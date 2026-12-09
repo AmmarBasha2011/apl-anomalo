@@ -1,20 +1,20 @@
 {
-  "name": "anomalo",
-  "package": "anomalo",
-  "version": "1.0.0",
-  "title": "مكتبة anomalo — مكتبة anomalo للغة APL للغة APL",
-  "description": "مكتبة anomalo للغة APL. كلمات عربية للغة APL تلف حزمة anomalo.",
-  "entry": "anomalo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "anomalo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "anomalo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-anomalo"
+ "name": "anomalo",
+ "package": "anomalo",
+ "version": "1.0.0",
+ "title": "مكتبة anomalo للغة APL",
+ "description": "مكتبة anomalo للغة APL. كلمات عربية للغة APL تلف حزمة anomalo.",
+ "entry": "anomalo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "anomalo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "anomalo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-anomalo"
 }
