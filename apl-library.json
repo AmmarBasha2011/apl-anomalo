@@ -3,7 +3,7 @@
  "package": "anomalo",
  "version": "1.0.0",
  "title": "مكتبة anomalo للغة APL",
- "description": "مكتبة anomalo للغة APL. كلمات عربية للغة APL تلف حزمة anomalo.",
+ "description": "التعامل مع واجهة Anomalo بأسماء عربية: الطلبات، وفحص التحديثات، وإشعاراتها.",
  "entry": "anomalo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
